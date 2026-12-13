@@ -15,3 +15,8 @@ keystore.properties
 keystore/
 backup/
 
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
